@@ -1,0 +1,44 @@
+/* Custom styles beyond Tailwind */
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.font-mono {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar for dark theme */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+::-webkit-scrollbar-thumb {
+  background: #262626;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #404040;
+}
+
+/* Textarea focus glow */
+textarea:focus, input:focus {
+  box-shadow: 0 0 0 1px rgba(74, 222, 128, 0.15);
+}
+
+/* Button press effect */
+button:active, a:active {
+  transform: scale(0.98);
+}
+
+/* Card hover lift shadow */
+.group:hover {
+  box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.5);
+}
